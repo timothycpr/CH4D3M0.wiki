@@ -6,6 +6,6 @@ With 9 watts of DC available and 5.6W required to hold the coils, we have about 
 
 The Arduino Due runs input power through a SS1P3L diode, which is rated for 1.5A at 135C or below. When accounting for efficiencies, this supply would pull around 1A during cap charging and drop to about 600mA while only holding the coils.
 
-The automotive relay can be replaced with something like a G5Q-1A4-DC12, which needs less than 20mA to trigger.
+The automotive relay can be replaced with something like a G5Q-1A4-DC12, which needs less than 20mA to trigger. The 8A discharge warrants examination of the trace cross section, but the fact that it will be infrequent and last for no more than 75ms means we need only ensure that brief peak can be handled without damage rather than planning for a sustained 8A draw.
 
 A PCB reflecting these changes is forthcoming
